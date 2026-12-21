@@ -1,0 +1,51 @@
+{
+  "name": "Mohamed Ashfaq Jareed",
+  "username": "ashfaqjareed",
+  "location": "Colombo, Sri Lanka",
+  "availability": "Open to freelance work and internships",
+  "typing": [
+    "Full-stack web developer",
+    "Graphic and product designer",
+    "Founder of NorthStarDevs",
+    "Software engineering undergrad",
+    "Photographer"
+  ],
+  "about": [
+    "I am a software engineering student at NIBM and the founder of NorthStarDevs, a web and AI studio in Colombo.",
+    "I design it, build it and ship it: websites, web apps, ordering systems and brand graphics for real businesses."
+  ],
+  "strengths": [
+    { "title": "End to end", "text": "From first sketch to a deployed product, frontend, backend and database." },
+    { "title": "Design and code", "text": "I design what I build, so the finished screen matches the idea." },
+    { "title": "Real problems", "text": "Ordering, venue feedback and community sites made for people in Sri Lanka." },
+    { "title": "AI in the workflow", "text": "I use AI tools to move faster and build AI features into products." }
+  ],
+  "projects": [
+    { "name": "Ordera", "status": "Beta", "text": "WhatsApp ordering for Sri Lankan restaurants, with a kitchen screen and pickup PIN.", "tags": "Node.js · MongoDB · WhatsApp API", "url": "https://ashfaqjareed.vercel.app/work/ordera" },
+    { "name": "Tether", "status": "In development", "text": "NFC and QR table tags that connect venues with their customers.", "tags": "NFC · QR · Web", "url": "https://ashfaqjareed.vercel.app/work/tether" },
+    { "name": "AJ Vantage", "status": "Beta", "text": "Luxury leather goods e-commerce store.", "tags": "JavaScript · Firebase", "url": "https://ashfaqjareed.vercel.app/work/aj-vantage" },
+    { "name": "Mabola Jummah Masjid", "status": "Pro bono", "text": "A trilingual website for Al Ashraffiyah Jummah Masjid, Mabola.", "tags": "Web · Three languages", "url": "https://ashfaqjareed.vercel.app/work/mabola-masjid" },
+    { "name": "Design SkillPack", "status": "Open source", "text": "A skill that makes an AI ask the right questions, work like a team and check itself.", "tags": "AI skills · Design", "url": "https://github.com/ashfaqjareed/Design-SkillPack" }
+  ],
+  "stack": {
+    "Frontend": ["HTML", "CSS", "JavaScript", "React", "Next.js"],
+    "Backend": ["Node.js", "Express", "C#", ".NET", "Java", "Python"],
+    "Data": ["MySQL", "MongoDB", "Firebase"],
+    "Ship": ["Git", "GitHub", "Vercel", "Netlify", "Render", "GitHub Pages"],
+    "Design": ["Figma", "Canva", "Lightroom", "Notion"],
+    "AI": ["Claude", "Gemini", "ChatGPT", "Antigravity"]
+  },
+  "openSource": {
+    "title": "Open source",
+    "text": "Sent a pull request to ThunderID that fixes a documentation example.",
+    "url": "https://github.com/thunder-id/thunderid/pull/7523"
+  },
+  "links": [
+    { "label": "Portfolio", "url": "https://ashfaqjareed.vercel.app" },
+    { "label": "NorthStarDevs", "url": "https://northstardevs.vercel.app" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-ashfaq-jareed-20070401mh" },
+    { "label": "Instagram", "url": "https://www.instagram.com/supreme.dudeo" },
+    { "label": "Contact me", "url": "https://ashfaqjareed.vercel.app/contact" }
+  ],
+  "snake": true
+}
