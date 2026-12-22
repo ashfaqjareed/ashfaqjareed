@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="150" viewBox="0 0 160 150" role="img" aria-label="X: @MJM_ASHFAQ">
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}.ch{opacity:1!important}.move{display:none}.still{display:inline!important}}</style>
+<defs><clipPath id="tile"><rect x="6" y="6" width="148" height="138" rx="22"/></clipPath><path id="b88" d="M528 0 349 273 164 0H26L288 365L44 720H196L366 459L542 720H680L427 368L680 0Z"/></defs>
+<rect x="6" y="6" width="148" height="138" rx="22" fill="#F6F1E5"/>
+<g transform="translate(54.51 32) scale(0.2031)" color="#1A1610"><path d="M149.079 108.399L242.33 0h-22.098l-80.97 94.12L74.59 0H0l97.796 142.328L0 256h22.1l85.507-99.395L175.905 256h74.59L149.073 108.399zM118.81 143.58l-9.909-14.172l-78.84-112.773h33.943l63.625 91.011l9.909 14.173l82.705 118.3H186.3l-67.49-96.533z"/></g>
+<g fill="#1A1610" transform="translate(70.81 118) scale(0.02600 -0.02600)"><use href="#b88" x="0"/></g>
+</svg>

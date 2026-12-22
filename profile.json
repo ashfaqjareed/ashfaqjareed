@@ -2,50 +2,73 @@
   "name": "Mohamed Ashfaq Jareed",
   "username": "ashfaqjareed",
   "location": "Colombo, Sri Lanka",
-  "availability": "Open to freelance work and internships",
+  "availability": "Open to freelance and internships",
+  "website": "https://ashfaqjareed.vercel.app",
   "typing": [
-    "Full-stack web developer",
+    "Full-stack developer",
     "Graphic and product designer",
     "Founder of NorthStarDevs",
-    "Software engineering undergrad",
+    "Software engineering student",
     "Photographer"
   ],
-  "about": [
-    "I am a software engineering student at NIBM and the founder of NorthStarDevs, a web and AI studio in Colombo.",
-    "I design it, build it and ship it: websites, web apps, ordering systems and brand graphics for real businesses."
+
+  "about": "Software engineering student and founder of NorthStarDevs. I design the screen, then I build it.",
+  "facts": [
+    { "icon": "graduation-cap", "text": "Studying at NIBM" },
+    { "icon": "translate", "text": "English, Tamil, Arabic" },
+    { "icon": "camera", "text": "Photographer" }
   ],
   "strengths": [
-    { "title": "End to end", "text": "From first sketch to a deployed product, frontend, backend and database." },
-    { "title": "Design and code", "text": "I design what I build, so the finished screen matches the idea." },
-    { "title": "Real problems", "text": "Ordering, venue feedback and community sites made for people in Sri Lanka." },
-    { "title": "AI in the workflow", "text": "I use AI tools to move faster and build AI features into products." }
+    { "title": "End to end", "icon": "path", "text": "From first sketch to live product." },
+    { "title": "Design and code", "icon": "bezier-curve", "text": "One person for both. Nothing is lost." },
+    { "title": "Local problems", "icon": "storefront", "text": "Built for Sri Lankan shops and venues." },
+    { "title": "AI at work", "icon": "sparkle", "text": "To build faster, and inside products." }
   ],
+
+  "projectsTitle": "What I am building",
   "projects": [
-    { "name": "Ordera", "status": "Beta", "text": "WhatsApp ordering for Sri Lankan restaurants, with a kitchen screen and pickup PIN.", "tags": "Node.js · MongoDB · WhatsApp API", "url": "https://ashfaqjareed.vercel.app/work/ordera" },
-    { "name": "Tether", "status": "In development", "text": "NFC and QR table tags that connect venues with their customers.", "tags": "NFC · QR · Web", "url": "https://ashfaqjareed.vercel.app/work/tether" },
-    { "name": "AJ Vantage", "status": "Beta", "text": "Luxury leather goods e-commerce store.", "tags": "JavaScript · Firebase", "url": "https://ashfaqjareed.vercel.app/work/aj-vantage" },
-    { "name": "Mabola Jummah Masjid", "status": "Pro bono", "text": "A trilingual website for Al Ashraffiyah Jummah Masjid, Mabola.", "tags": "Web · Three languages", "url": "https://ashfaqjareed.vercel.app/work/mabola-masjid" },
-    { "name": "Design SkillPack", "status": "Open source", "text": "A skill that makes an AI ask the right questions, work like a team and check itself.", "tags": "AI skills · Design", "url": "https://github.com/ashfaqjareed/Design-SkillPack" }
+    { "show": true, "name": "Tether", "status": "In development", "text": "NFC and QR table tags for cafes and venues.", "url": "https://ashfaqjareed.vercel.app/work/tether", "color": "cream", "art": "tag" },
+    { "show": true, "name": "Ordera", "status": "Live", "text": "WhatsApp orders, straight to the kitchen screen.", "url": "https://ashfaqjareed.vercel.app/work/ordera", "color": "lime", "art": "receipt" },
+    { "show": true, "name": "Metro +", "status": "Prototype", "text": "Buses moving on a live 3D map, using demo data.", "url": "", "color": "cobalt", "art": "bus" },
+    { "show": true, "name": "AJ Vantage", "status": "Beta", "text": "Online store for luxury leather goods.", "url": "https://ashfaqjareed.vercel.app/work/aj-vantage", "color": "ink", "art": "bag" },
+    { "show": true, "name": "NSD", "status": "Live", "text": "NorthStarDevs, my web and AI studio in Colombo.", "url": "https://northstardevs.vercel.app", "color": "orange", "art": "compass" },
+    { "show": true, "name": "Design SkillPack", "status": "Open source", "text": "Makes AI ask first, then check its own work.", "url": "https://github.com/ashfaqjareed/Design-SkillPack", "color": "cream", "art": "layers" }
   ],
-  "stack": {
-    "Frontend": ["HTML", "CSS", "JavaScript", "React", "Next.js"],
-    "Backend": ["Node.js", "Express", "C#", ".NET", "Java", "Python"],
-    "Data": ["MySQL", "MongoDB", "Firebase"],
-    "Ship": ["Git", "GitHub", "Vercel", "Netlify", "Render", "GitHub Pages"],
-    "Design": ["Figma", "Canva", "Lightroom", "Notion"],
-    "AI": ["Claude", "Gemini", "ChatGPT", "Antigravity"]
-  },
-  "openSource": {
-    "title": "Open source",
-    "text": "Sent a pull request to ThunderID that fixes a documentation example.",
-    "url": "https://github.com/thunder-id/thunderid/pull/7523"
-  },
-  "links": [
-    { "label": "Portfolio", "url": "https://ashfaqjareed.vercel.app" },
-    { "label": "NorthStarDevs", "url": "https://northstardevs.vercel.app" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-ashfaq-jareed-20070401mh" },
-    { "label": "Instagram", "url": "https://www.instagram.com/supreme.dudeo" },
-    { "label": "Contact me", "url": "https://ashfaqjareed.vercel.app/contact" }
+
+  "openSourceTitle": "Open source I contribute to",
+  "openSource": [
+    {
+      "show": true, "name": "ThunderID", "text": "Open source identity and sign-in platform.", "url": "https://github.com/thunder-id/thunderid/pulls?q=is%3Apr+author%3Aashfaqjareed", "color": "lime", "art": "branch",
+      "tasks": [
+        { "text": "Fix the OpenID4VP docs example", "status": "In review" }
+      ]
+    }
   ],
-  "snake": true
+
+  "gameTitle": "My road so far",
+  "game": {
+    "show": true,
+    "ladders": ["Founded NorthStarDevs", "Launched Ordera", "First pull request to ThunderID"],
+    "snakes": ["One missing comma", "It works on my machine", "Just one small change"],
+    "win": "Shipped it"
+  },
+
+  "toolsTitle": "Tools I use",
+  "tools": [
+    "HTML", "CSS", "JavaScript", "React", "Next.js", "Node.js", "Express", "C#", ".NET", "Java",
+    "Python", "MySQL", "MongoDB", "Firebase", "Supabase", "Git", "GitHub", "Vercel", "Netlify", "Render",
+    "Figma", "Canva", "Lightroom", "Notion", "Claude", "Gemini", "Antigravity"
+  ],
+
+  "socialsTitle": "Find me",
+  "socials": [
+    { "label": "Portfolio", "handle": "See my work", "icon": "globe-hemisphere-east", "url": "https://ashfaqjareed.vercel.app" },
+    { "label": "LinkedIn", "handle": "Ashfaq Jareed", "icon": "linkedin", "url": "https://www.linkedin.com/in/mohamed-ashfaq-jareed-20070401mh" },
+    { "label": "Instagram", "handle": "@supreme.dudeo", "icon": "instagram", "url": "https://www.instagram.com/supreme.dudeo" },
+    { "label": "Threads", "handle": "@supreme.dudeo", "icon": "threads", "url": "https://www.threads.net/@supreme.dudeo" },
+    { "label": "X", "handle": "@MJM_ASHFAQ", "icon": "x", "url": "https://x.com/MJM_ASHFAQ" },
+    { "label": "Medium", "handle": "@ashfaqjareed", "icon": "medium", "url": "https://medium.com/@ashfaqjareed" },
+    { "label": "Reddit", "handle": "u/ashfaqjareed", "icon": "reddit", "url": "https://www.reddit.com/user/ashfaqjareed" },
+    { "label": "Contact", "handle": "Send a message", "icon": "envelope-simple", "url": "https://ashfaqjareed.vercel.app/contact" }
+  ]
 }

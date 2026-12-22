@@ -2,7 +2,7 @@ name: Build profile
 on:
   push:
     branches: [main]
-    paths: ["profile.json", "scripts/**", ".github/workflows/build.yml"]
+    paths: ["profile.json", "photo.*", "scripts/**", ".github/workflows/build.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: npm install --no-save --no-package-lock --prefix . sharp
       - run: node scripts/build.mjs
       - name: Save the result
         run: |
